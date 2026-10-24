@@ -33,8 +33,8 @@ func TestLetStatements(t *testing.T) {
 		{"foobar"},
 	}
 
-	for _, tt := range tests {
-		stmt := program.Statements[0]
+	for i, tt := range tests {
+		stmt := program.Statements[i]
 		if !testLetStatement(t, stmt, tt.expectedIdentifier) {
 			return
 		}
